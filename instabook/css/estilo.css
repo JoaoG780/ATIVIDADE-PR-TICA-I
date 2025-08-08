@@ -1,0 +1,119 @@
+body {
+    background-color: rgb(240, 240, 240);
+    display: flex;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cabecalho {
+    background-color: white;
+    width: 10vh;
+    height: 100vh;    
+}
+.principal {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    margin: auto;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    height: 90vh;
+}
+.inicio {
+    width: 100vh;
+    display: flex; 
+    justify-content: space-between;
+    height: auto;
+    
+}
+.botaoCabecalho {
+    background: none;
+    border: 0px;
+    display: flex;
+    margin: auto;
+    margin-top: 3vh;
+    margin-bottom: 4vh;
+}
+.icones{
+    width: 4vh;
+    height: auto; 
+}
+.fotoPerfil {
+    width: 9vh;
+    height: 9vh; 
+    border-radius: 50px;
+    margin: 5vh;
+    margin-right: 2vh;
+}
+.nome {
+    margin-bottom: 0px;
+    margin-top: 7vh;
+}
+.usuario {
+    margin-top: 0px;
+    color: rgba(0, 0, 0, 0.616)  ;
+}
+.editar {
+    background-color: black;
+    color: white;
+    height: 6vh; 
+    margin: 5vh;
+    margin-top: 10vh;
+    border-radius: 10px;
+    border: 0px;
+    padding: 0px 4vh 0px;
+    font-size:medium;
+}
+.infos {
+    display: flex;
+}
+.caixaTexto {
+    height: 10vh;
+    width: 90vh;
+    border-radius: 5px;
+    border-color: rgba(0, 0, 0, 0.342);
+    border-style: solid;
+    padding-left: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+.btnPostar {
+    width: 12vh;
+    padding: 2vh;
+    border-radius: 5px;
+    border-style: hidden;
+    background-color: black;
+    color: white;
+    margin-top: 2vh;
+    font-size: medium;
+}
+.user {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100vh;
+    justify-content: start;
+    height: 12vh;
+}
+.post {
+    margin: 1vh;
+}
+.comentario {
+    margin-left: 6vh;
+    margin-top: 0px;
+}
+.botaoPost {
+    height: 2vh;
+}
+.btnPost {
+    border-style: hidden;
+    background: none;
+    margin-left: 6vh;
+    margin-top: 1vh;
+}
+button {
+    cursor: pointer;
+}
